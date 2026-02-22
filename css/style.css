@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#e0eafc,#cfdef3);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.title{
+    text-align: center;
+    margin:40px 0;
+    font-size:40px;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    /* el autofit pone las columnas que caben o que encajen y el minmax es el espacio flexible de cada una*/
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);/*le da esa sombra bonita^^*/
+} /*animacion de las tarjetas >_<*/ 
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:20px;
+    color:#555;
+}
+
+.card a{
+    text-decoration:none; /*quita el subrayado :)*/
+    background:#4a90e2;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.card a:hover{
+    background:#357ab8;
+} /* cuando paso el mause o la cosita para dar click el azul cambia y es mas oscurito*/

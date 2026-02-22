@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:800px;
+    height:500px;
+    display:grid;
+
+    grid-template-areas:
+        "cabecera cabecera cabecera"
+        "l1 cuerpo r1"
+        "l2 cuerpo r1"
+        "pie pie pie";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 70px 1fr 1fr 70px;
+    border:2px solid black;
+}
+
+/* Todas las cajas */
+.container div{
+    border:1px solid black;
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+/* Asignación de áreas */
+.cabecera{ grid-area: cabecera; }
+.l1{ grid-area: l1; }
+.l2{ grid-area: l2; }
+.cuerpo{ grid-area: cuerpo; }
+.r1{ grid-area: r1; }
+.pie{ grid-area: pie; }
